@@ -1,0 +1,12 @@
+sentence-transformers
+faiss-cpu
+rank-bm25
+numpy
+fastapi
+uvicorn
+pydantic
+streamlit
+pandas
+pytest
+httpx
+requests
