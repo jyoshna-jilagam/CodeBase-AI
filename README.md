@@ -45,8 +45,6 @@ Python and Markdown only. Gold labels are file-level. Free LLMs are rate-limited
 ## Future work
 More languages (tree-sitter), call-graph retrieval, incremental re-indexing, streaming answers.
 
-## Screenshots
-Add after running the app.
 
 ## Attribution
 Evaluated on [FastAPI](https://github.com/fastapi/fastapi) (MIT, © Sebastián Ramírez). Repository content is used for indexing only; respect each repository's license.
